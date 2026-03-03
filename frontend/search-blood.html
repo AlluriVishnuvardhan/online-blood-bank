@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Blood - BloodConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-left">
+                <span class="logo">🩸</span>
+                <h1 class="logo-text">BloodConnect</h1>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <button onclick="goBack()" class="back-btn">← Back</button>
+        
+        <div class="form-container">
+            <h2 style="text-align: center; color: #d32f2f; margin-bottom: 2rem;">Search Blood Donors</h2>
+            
+            <form id="searchForm" onsubmit="handleBloodSearch(event)">
+                <div class="form-group">
+                    <label for="blood_group">Blood Group:</label>
+                    <select id="blood_group" name="blood_group">
+                        <option value="">Any Blood Group</option>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city" placeholder="Enter city (optional)">
+                </div>
+                
+                <div class="form-group">
+                    <label for="state">State:</label>
+                    <input type="text" id="state" name="state" placeholder="Enter state (optional)">
+                </div>
+                
+                <div class="form-group">
+                    <label for="pincode">Pincode:</label>
+                    <input type="text" id="pincode" name="pincode" pattern="[0-9]{6}" placeholder="Enter pincode (optional)">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone_number">Phone Number:</label>
+                    <input type="tel" id="phone_number" name="phone_number" pattern="[0-9]{10}" placeholder="Enter phone (optional)">
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%;">Search Donors</button>
+            </form>
+        </div>
+        
+        <div id="searchResults" style="max-width: 800px; margin: 2rem auto; padding: 0 1rem;"></div>
+    </main>
+
+    <footer>
+        <p>© 2025 BloodConnect – Save Lives, Donate Blood.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

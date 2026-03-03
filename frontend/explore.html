@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - BloodConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-left">
+                <span class="logo">🩸</span>
+                <h1 class="logo-text">BloodConnect</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <button onclick="goBack()" class="back-btn">← Back</button>
+        
+        <div class="hero-content">
+            <h2>How can we help you today?</h2>
+            <p>Choose an option below</p>
+            
+            <div class="explore-buttons">
+                <button onclick="openRegisterDonor()" class="explore-btn">
+                    🩸 Register Donor
+                </button>
+                <button onclick="openSearchBlood()" class="explore-btn">
+                    🔍 Search Blood
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 BloodConnect – Save Lives, Donate Blood.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

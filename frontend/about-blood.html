@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Blood - BloodConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-left">
+                <span class="logo">🩸</span>
+                <h1 class="logo-text">BloodConnect</h1>
+            </div>
+            <div class="nav-right">
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="about-us.html">About Us</a>
+                    <a href="about-blood.html">About Blood</a>
+                </nav>
+                <div class="auth-buttons">
+                    <button onclick="openLogin()" class="btn-secondary">Login</button>
+                    <button onclick="openSignup()" class="btn-secondary">Signup</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding: 2rem; max-width: 800px; margin: 0 auto;">
+        <h2 style="color: #d32f2f; text-align: center; margin-bottom: 2rem;">About Blood Donation</h2>
+        
+        <div style="background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); margin-bottom: 2rem;">
+            <h3 style="color: #d32f2f;">Blood Groups</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin: 1rem 0;">
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>A+</strong><br>Can donate to: A+, AB+
+                </div>
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>A-</strong><br>Can donate to: A+, A-, AB+, AB-
+                </div>
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>B+</strong><br>Can donate to: B+, AB+
+                </div>
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>B-</strong><br>Can donate to: B+, B-, AB+, AB-
+                </div>
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>AB+</strong><br>Universal Plasma Donor
+                </div>
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>AB-</strong><br>Can donate to: AB+, AB-
+                </div>
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>O+</strong><br>Can donate to: A+, B+, AB+, O+
+                </div>
+                <div style="text-align: center; padding: 1rem; background: #ffebee; border-radius: 5px;">
+                    <strong>O-</strong><br>Universal Blood Donor
+                </div>
+            </div>
+        </div>
+        
+        <div style="background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            <h3 style="color: #d32f2f;">Donation Facts</h3>
+            <ul>
+                <li>One donation can save up to 3 lives</li>
+                <li>You can donate every 56 days (8 weeks)</li>
+                <li>The donation process takes about 10-15 minutes</li>
+                <li>Your body replaces donated blood within 24-48 hours</li>
+                <li>Only 3% of eligible people donate blood annually</li>
+            </ul>
+            
+            <h3 style="color: #d32f2f;">Who Can Donate?</h3>
+            <ul>
+                <li>Age: 18-65 years old</li>
+                <li>Weight: At least 50 kg (110 lbs)</li>
+                <li>Good general health</li>
+                <li>No recent illness or medication restrictions</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 BloodConnect – Save Lives, Donate Blood.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
